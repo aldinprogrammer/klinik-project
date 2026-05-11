@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-dark-grad-1: #0a0a0f;
+  --color-dark-grad-2: #1a0533;
+  --color-dark-grad-3: #0d1b2a;
+  
+  --color-accent-rose: #C9A96E;
+  --color-accent-violet: #8B5CF6;
+  --color-accent-white: #F8F6FF;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  :root {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl;
+  }
+  
+  .glass-glow-violet {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.2);
+  }
+  
+  .glass-glow-rose {
+    box-shadow: 0 0 20px rgba(201, 169, 110, 0.2);
+  }
+  
+  .text-gradient-rose {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-accent-rose to-accent-white;
+  }
+  
+  .text-gradient-violet {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-accent-violet to-accent-white;
+  }
+}
+
+body {
+  @apply bg-dark-grad-1 text-accent-white font-sans antialiased overflow-x-hidden;
+  background: linear-gradient(135deg, var(--color-dark-grad-1) 0%, var(--color-dark-grad-2) 50%, var(--color-dark-grad-3) 100%);
+  min-height: 100vh;
+}
