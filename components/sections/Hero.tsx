@@ -102,7 +102,7 @@ export function Hero() {
             
             <div className="relative w-full h-full rounded-[2rem] overflow-hidden">
               <Image
-                src="https://ik.imagekit.io/wubvxpnei/hero_section.png"
+                src="https://ik.imagekit.io/wubvxpnei/lumiere_hero.png"
                 alt="Lumière Clinic Beauty Treatment"
                 fill
                 priority
